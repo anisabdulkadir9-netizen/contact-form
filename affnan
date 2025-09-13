@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> affnan Handmade Shoes</title>
+  <link rel="stylesheet" type="text/css" href="aff.css" />
+</head>
+<body>
+  <header>
+    <h1>Handmade Shoes</h1>
+    <nav>
+      <a href="#products">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <img src="logo.png"  alt="" class="right-img">
+  </header>
+
+  <section class="hero">
+    <h2>Unique. Comfortable. Handmade.</h2>
+    <p>Explore our collection of artisan shoes crafted with care.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+
+  <section id="products" class="products">
+    <h2>Our Shoes</h2>
+    <div class="product-list">
+  <div class="product">
+    <img src="https://via.placeholder.com/250" alt="Classic Brown Shoe">
+    <h3>Classic Brown</h3>
+    <p>N 145,000</p>
+    <button onclick="addToCart('Classic Brown', 120)">Add to Cart</button>
+  </div>
+  <div class="product">
+    <img src="https://via.placeholder.com/250" alt="Urban Black Shoe">
+    <h3>Urban Black</h3>
+    <p>N 150,000</p>
+    <button onclick="addToCart('Urban Black', 130)">Add to Cart</button>
+  </div>
+
+  <!-- New shoe entries -->
+  <div class="product">
+    <img src="https://via.placeholder.com/250?text=Chairman+Brown" alt="Chairman Brown Shoe">
+    <h3>Chairman Brown</h3>
+    <p>N 155,000</p>
+    <button onclick="addToCart('Chairman Brown', 135)">Add to Cart</button>
+  </div>
+  <div class="product">
+    <img src="https://via.placeholder.com/250?text=Wingtip+Captoe" alt="Wingtip Captoe Shoe">
+    <h3>Wingtip Cap‑Toe</h3>
+    <p>N 160,000</p>
+    <button onclick="addToCart('Wingtip Cap‑Toe', 140)">Add to Cart</button>
+  </div>
+  <div class="product">
+    <img src="https://via.placeholder.com/250?text=Derby+Brown" alt="Brown Derby Shoe">
+    <h3>Derby Brown</h3>
+    <p>N 150,000</p>
+    <button onclick="addToCart('Derby Brown', 130)">Add to Cart</button>
+  </div>
+  <div class="product">
+    <img src="https://via.placeholder.com/250?text=Wingtip+Oxford" alt="Wingtip Oxford Shoe">
+    <h3>Wingtip Oxford</h3>
+    <p>N 165,000</p>
+    <button onclick="addToCart('Wingtip Oxford', 145)">Add to Cart</button>
+  </div>
+</div>
+
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>Each pair is crafted by hand, ensuring comfort and individuality. We're passionate artisans who believe in slow fashion and timeless design.</p>
+  </section>
+
+ <form action="https://formsubmit.co/abeke4olanre@gmail.com" method="POST">
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+
+    <input type="text" name="name" placeholder="Your Name" required /><br>
+
+    <input type="email" name="email" placeholder="Your Email" required /><br>
+
+    <textarea name="message" placeholder="Your Message" required></textarea><br>
+
+    <button type="submit" class="s">Send</button>
+  </section>
+</form>
+
+  <footer>
+    <p>&copy; 2025 Handmade Shoes . All rights reserved.</p>
+  </footer>
+
+  <script src="aff.js"></script>
+</body>
+</html>
